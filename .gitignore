@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Checkpoints (can be large, train your own)
+checkpoints/
+*.pt
+
+# OS
+.DS_Store
